@@ -1,17 +1,13 @@
-| K\A             | Reservation | Gæst | Borgerforeningnsmedlemmer | Borgerforening | Medborgerhus | Depositum | Leje | Hjemmeside | Besked | Ophold | Vagtplan | Kvittering/påmindelse | Anmodning |   |   |
-|-----------------|-------------|------|---------------------------|----------------|--------------|-----------|------|------------|--------|--------|----------|-----------------------|-----------|---|---|
-| Anmodet         |      ✓      |   ✓  |                           |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Godkenndt       |      ✓      |      |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Reserveret      |      ✓      |      |             ✓             |                |       ✓      |           |      |            |        |        |          |                       |           |   |   |
-| Anulleret       |      ✓      |   ✓  |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Afvist          |      ✓      |      |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Redigeret       |      ✓      |      |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Afsluttet       |             |      |                           |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Kvitteret       |      ✓      |   ✓  |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Betalt          |             |   ✓  |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Kontaktet       |             |   ✓  |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Rengøring valgt |      ✓      |   ✓  |             ?             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Fremvist        |      ✓      |   ✓  |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Refunderet      |             |   ✓  |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Startet         |             |      |                           |                |              |           |      |            |        |        |          |                       |           |   |   |
-| Påmindet        |      ✓      |   ✓  |             ✓             |                |              |           |      |            |        |        |          |                       |           |   |   |
+| E\K        | Gæst | Reservation | Borgerforeningsmedlemmer | Medborgerhus/kalender | Depositum | Leje |
+|------------|------|-------------|--------------------------|-----------------------|-----------|------|
+| Anmodet    |   ✓  |      ✓      |                          |                       |           |      |
+| Godkendt   |      |      ✓      |             ✓            |                       |           |      |
+| Reserveret |      |             |                          |           ✓           |           |      |
+| Anulleret  |      |      ✓      |             ✓            |                       |           |   ✓  |
+| Afvist     |      |      ✓      |             ✓            |                       |           |      |
+| Redigeret  |      |      ✓      |             ✓            |                       |           |      |
+| Kvitteret  |   ✓  |             |             ✓            |                       |     ✓     |   ✓  |
+| Betalt     |   ✓  |             |                          |                       |     ✓     |   ✓  |
+| Rengjort   |   ✓  |             |             ✓            |           ✓           |           |      |
+| Refunderet |   ✓  |             |                          |                       |     ✓     |   ✓  |
+| Påmindet   |   ✓  |             |             ✓            |                       |           |      |
