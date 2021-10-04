@@ -1,4 +1,4 @@
-# Krav ud fra interviewet
+# Krav fra interviewet
 
 Dette er listen af ønsker fra Østrup borgerforening, som de fremgår af det første interview. bagefter er der en første liste af andre krav, som man kan forestille sig systemet skal kunne håndtere, som så skal prioriteres med MoSCoW.
 
@@ -16,7 +16,8 @@ Dette er listen af ønsker fra Østrup borgerforening, som de fremgår af det f�
 - Borgerforeningen skal kunne se fuld status og info af alle reservationer.
 - Det ville være fedt hvis betaling kan håndteres igennem systemet.
 
-#### Udvidet kravsliste lavet på baggrund af User Stories - en arbejdsmetode fra agile frameworks.
+# Udvidet kravsliste
+lavet på baggrund af User Stories - en arbejdsmetode fra agile frameworks.
 
 1. Gæsten skal anmode om reservation af forsamlingshuset.
 2. Gæsten skal annullere forsamlingshuset.
