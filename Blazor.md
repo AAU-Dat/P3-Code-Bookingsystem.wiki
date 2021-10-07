@@ -10,12 +10,12 @@
  - Det er stadig i preview
 May 2020
 ## Blasor Server
-###Pros
+### Pros
  - Mindre download størrelse, hurtigere indlæsnings tider
  - Kører på fuldt featured .NET runtime
  - Koden forlader ikke serveren
  - Simplificeret arkitektur
-###Cons
+### Cons
  - Latency 
  - Ingen offlinesupport
  - Bruger flere server resurser
