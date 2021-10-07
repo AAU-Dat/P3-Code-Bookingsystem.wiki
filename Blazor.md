@@ -1,2 +1,2 @@
 # Blazor webassembly vs Blazor server
-![Blazor webassembly vs Blazor server](https://imgur.com/axXCT5t)
+![Blazor webassembly vs Blazor server](<blockquote class="imgur-embed-pub" lang="en" data-id="a/9Zh6MHD" data-context="false" ><a href="//imgur.com/a/9Zh6MHD"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
