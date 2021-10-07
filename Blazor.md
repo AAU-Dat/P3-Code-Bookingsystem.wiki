@@ -22,6 +22,8 @@ Your C# code can easily call JavaScript APIs and libraries. You can continue to 
 
 When using server-side code execution, Blazor takes care of seamlessly executing any JavaScript code on the client.
 
+[Kilde/download side for Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
+
 # Blazor webassembly vs Blazor server
 ## Blazor webassembly
 ### Pros
