@@ -8,7 +8,9 @@
  - Større download størrelse
  - SKAL bruge webassembly
  - Det er stadig i preview
+
 May 2020
+
 ## Blasor Server
 ### Pros
  - Mindre download størrelse, hurtigere indlæsnings tider
@@ -19,5 +21,7 @@ May 2020
  - Latency 
  - Ingen offlinesupport
  - Bruger flere server resurser
+
 .NET Core 3.0
+
 vi skal tage et valg her :)
