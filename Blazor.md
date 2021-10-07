@@ -49,4 +49,6 @@ May 2020
 
 .NET Core 3.0
 
+[Kilde](https://www.youtube.com/watch?v=MetcuX1OHD0&ab_channel=MicrosoftVisualStudio)
+
 vi skal tage et valg her :)
