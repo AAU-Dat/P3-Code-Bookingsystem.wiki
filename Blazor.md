@@ -1,2 +1,12 @@
 # Blazor webassembly vs Blazor server
-![Blazor webassembly vs Blazor server](<blockquote class="imgur-embed-pub" lang="en" data-id="a/9Zh6MHD" data-context="false" ><a href="//imgur.com/a/9Zh6MHD"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+## Blazor webassembly
+### Pros
+ - True SPA (single page application), fuldt interactivt
+ - Bruger clientens resurser
+ - understøtter offline, stiske sider, og PWA (Progressive web application) senarier 
+### Cons
+ - Større download størrelse
+ - SKAL bruge webassembly
+ - Det er stadig i preview
+
+vi skal tage et valg her :)
