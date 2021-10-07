@@ -52,3 +52,6 @@ May 2020
 [Kilde](https://www.youtube.com/watch?v=MetcuX1OHD0&ab_channel=MicrosoftVisualStudio)
 
 vi skal tage et valg her :)
+
+# Guide til at programmere med Blaze
+[Liiiiiiiiiiiiiiiiiiiiiiige her](https://www.youtube.com/watch?v=9BhbGbTsyeE&list=PLdo4fOcmZ0oUJCA3DCzKT79Oe3kdKEceX&index=1&ab_channel=dotNET)
