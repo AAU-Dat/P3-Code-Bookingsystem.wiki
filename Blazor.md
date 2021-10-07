@@ -10,7 +10,6 @@
  - Det er stadig i preview
 
 May 2020
-
 ## Blasor Server
 ### Pros
  - Mindre download størrelse, hurtigere indlæsnings tider
