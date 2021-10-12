@@ -1,6 +1,6 @@
 # Klasseaktiviteter
 ## Principper
-__ Tidligere har vi også forklaret de forskellige principper bag klasseaktiviteter som analyse af problem domænet.
+__ Tidligere har vi også forklaret de forskellige principper bag klasseaktiviteter som analyse af problem domænet. __
 
 I denne sektion klassificerer vi og abstraherer fra problemdomænet til at finde frem til nogle klasser. For at disse klasser kan være meningsfulde tildeler vi dem nogle hændelser.
 * **Klassificer objekter i problem domænet** - Der skal laves relevante abstraktioner og virkeligheden skal undersøges. Fokusser på problem domænet og de forskellige opfattelser brugere har af det. Selve applikationsdomænet og systemet skal ikke beskrives
