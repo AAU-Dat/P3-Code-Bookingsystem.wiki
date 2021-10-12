@@ -43,7 +43,7 @@ Gennem projektets udviklet har vi haft flere forskellige bud på hvad vores klas
 |      startet      | afleveret |  udleveret |
 |     gennemført    |  rengjort |    sendt   |
 ## Event table
-Der har været flere forskellige event table diskuteret gennem gruppens forløb, som der også har vist sig at være stor unighed om. Hvilket noget stammer fra vage udtryk og samtidig usikkerhed på hvad hændelser er, og hvordan de præcis interegrer med klasser. Dermed var følgende en af de føste even tables vi lavede:
+Der har været flere forskellige event table diskuteret gennem gruppens forløb, som der også har vist sig at være stor unighed om. Hvilket noget stammer fra vage udtryk og samtidig usikkerhed på hvad hændelser er, og hvordan de præcis interegrer med klasser. Dermed nogle af de første event tables:
 | H \ K       | Reservation | Gæst | Borgerforening | Kalender | Betaling |
 |-------------|:-----------:|:----:|:--------------:|:--------:|:--------:|
 | Anmodet     |      ✓      |   ✓  |                |          |          |
@@ -56,3 +56,19 @@ Der har været flere forskellige event table diskuteret gennem gruppens forløb,
 | Kvitteret   |             |   ✓  |        ✓       |          |          |
 | Registreret |      ✓      |      |                |     ✓    |          |
 | Påmindet    |             |   ✓  |        ✓       |          |          |
+
+| E \ C       | Gæst | Reservation | Depositum | Leje | Medborgerhuset | Borgerforeningen | Nøgle |
+|-------------|------|-------------|-----------|------|----------------|------------------|-------|
+| Reserveret  | ✓    | ✓           |           |      | ✓              |                  | ✓     |
+| Betalt      |      |             | ✓         | ✓    |                |                  |       |
+| Annullerede | ✓    | ✓           |           | ✓    |                | ✓                |       |
+| Godkendt    | ✓    | ✓           |           |      |                | ✓                |       |
+| Afvist      | ✓    | ✓           |           |      |                | ✓                |       |
+| Påmindet    | ✓    |             |           |      |                | ✓                |       |
+| Udleverede  |      |             |           |      | ✓              |                  | ✓     |
+| Afleverede  |      |             |           |      | ✓              |                  | ✓     |
+| Flytte      | ✓    | ✓           |           |      |                | ✓                |       |
+| Anmodet     | ✓    | ✓           |           |      |                | ✓                |       |
+| Refunderede |      |             | ✓         | ✓    |                |                  |       |
+| Kvitterede  | ✓    | ✓           | ✓         | ✓    |                | ✓                |       |
+| Afslutede   | ✓    | ✓           |           |      |                |                  |       |
