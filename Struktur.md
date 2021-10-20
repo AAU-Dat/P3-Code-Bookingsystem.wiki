@@ -1,7 +1,8 @@
+#Ny note: Det er forkert - skal redigeres
 Her er rapportens struktur
 Preface - suma sumarum og konklusion
 
-# Indledning
+### Indledning
   til rapporten (kontekst)
   viser hvad der vil blive præsenteret
   Problemformulering
@@ -9,7 +10,7 @@ Preface - suma sumarum og konklusion
 Noget tekst om hvordan vi kom frem til problemformulering
 Metode afsnit (ooad, interivew, user story)
 
-# Kravspecifikation (?)
+#### Kravspecifikation (?)
 
 En ide:
 indledning
