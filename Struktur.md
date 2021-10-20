@@ -1,4 +1,4 @@
-#Ny note: Det er forkert - skal redigeres
+# Ny note: Det er forkert - skal redigeres
 Her er rapportens struktur
 Preface - suma sumarum og konklusion
 
