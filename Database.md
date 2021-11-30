@@ -41,3 +41,7 @@ I've made a simple post deployment script which adds four guests and four reserv
 
 ## How to start the database
 I should add a guide to the readme on how to create a local database from the Visual Studio project.
+
+# Data Access
+This is a second project to handle the connection to the database. This project uses three NuGet packages: Dapper (micro ORM), Microsoft.Extensions.Configuration (handles configurations) and System.Data.SqlClient (handles the SQL connection).
+
