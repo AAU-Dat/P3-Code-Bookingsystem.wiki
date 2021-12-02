@@ -53,6 +53,13 @@ SendGrid’s Web API v3 supports the use of API Keys. API Keys allow you to use 
 
 API Keys can be used to authenticate the use of SendGrid’s v3 Web API, or the Mail API endpoint. API Keys may be assigned certain permissions, or scopes, that limit which API endpoints they are able to access.
 
+Your application, mail client, or website can all use API (Application Programming Interface) keys to authenticate access to SendGrid services. You can revoke an API key at any time without having to change your username and password, and an API key can be scoped to perform a limited number of actions.
+
+There are 3 different types of API keys:
+* **Full Access:**
+* **Restricted Access:**
+* **Billing Access:**
+
 ## Mail Send Endpoint 
 The Mail Send endpoint allows you to send email over SendGrid’s v3 Web API
 
