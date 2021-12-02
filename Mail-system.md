@@ -68,3 +68,6 @@ In order to send a dynamic template, specify the template ID with the `template_
 Further documentation can be found [here](https://docs.sendgrid.com/api-reference/how-to-use-the-sendgrid-v3-api/authentication) and [here](https://github.com/sendgrid/sendgrid-csharp)
 
 
+# Conclusion
+SQL server and SMTP require a server to setup, but that gives the advantage of full control, where as SendGrid has the opposite effect. The scalability of all of them are relative, but scale won't be relevant for this project.
+
