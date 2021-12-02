@@ -23,7 +23,7 @@ Simple Mail Transfer Protocol is allegedly the most common communication standar
 
 This is a library/namespace `System.Net.Mail`, specifically made for ASP.NET to automate communication. 
 
-It uses the `SmtpClicent` class as an application to mail using the SMTP. `MailMessage` is the mail class that is used to construct a mail, it includes the following properties `Attachment, Bcc, CC, BodyEncodining, HeadersEncoding, Body, Priority, To, ReplyToList, From, Subject`
+It uses the `SmtpClicent` class as an application to mail using the SMTP. `MailMessage` is the mail class that is used to construct a mail, it includes the following properties `Attachment`, `Bcc`, `CC`, `BodyEncodining`, `HeadersEncoding`, `Body`, `Priority`, To, `ReplyToList`, `From` and `Subject`
 
 Further information can be found [here](https://docs.microsoft.com/en-us/dotnet/api/system.net.mail?view=net-5.0) and [here](https://mailtrap.io/blog/send-emails-in-net/)
 
@@ -56,9 +56,9 @@ API Keys can be used to authenticate the use of SendGrid’s v3 Web API, or the 
 Your application, mail client, or website can all use API (Application Programming Interface) keys to authenticate access to SendGrid services. You can revoke an API key at any time without having to change your username and password, and an API key can be scoped to perform a limited number of actions.
 
 There are 3 different types of API keys:
-* **Full Access:**
-* **Restricted Access:**
-* **Billing Access:**
+* **Full Access:** Allows the API key to access `GET`, `PATCH`, `PUT`, `DELETE` and `POST` endpoints for all parts of your account, excluding billing and Email Address Validation.
+* **Restricted Access:** Customizes levels of access for all parts of your account, excluding billing and Email Address Validation.
+* **Billing Access:** Allows the API key to access billing endpoints for the account.
 
 ## Mail Send Endpoint 
 The Mail Send endpoint allows you to send email over SendGrid’s v3 Web API
