@@ -28,9 +28,12 @@ It uses the `SmtpClicent` class as an application to mail using the SMTP. `MailM
 Further information can be found [here](https://docs.microsoft.com/en-us/dotnet/api/system.net.mail?view=net-5.0) and [here](https://mailtrap.io/blog/send-emails-in-net/)
 
 # SendGrid - Email API
+## Disclaimers
 If you have a lacking understanding of STMP after reading the previous section and provided sources, then please read [this](https://docs.sendgrid.com/for-developers/sending-email/getting-started-smtp)
 
 First of all, it must be stated that this is freely available with some non essential missing features.[1](https://sendgrid.com/marketing/sendgrid-services-cro/)
+
+All requests must be made over HTTPS. The API does not support HTTP.
 
 ## Prerequisites
 Before you can start using the API, you need to do the following:
@@ -47,6 +50,8 @@ The API must have the following components:
 
 ## API Keys
 SendGrid’s Web API v3 supports the use of API Keys. API Keys allow you to use another method of authentication separate from your account username and password. API Keys add an additional layer of security for your account and can be assigned specific permissions to limit which areas of your account they may be used to access. API Keys can be generated in your account. To use keys, you must set a plain text header named “Authorization” with the contents of the header being “Bearer XXX” where XXX is your API Secret Key.
+
+API Keys can be used to authenticate the use of SendGrid’s v3 Web API, or the Mail API endpoint. API Keys may be assigned certain permissions, or scopes, that limit which API endpoints they are able to access.
 
 ## Mail Send Endpoint 
 The Mail Send endpoint allows you to send email over SendGrid’s v3 Web API
