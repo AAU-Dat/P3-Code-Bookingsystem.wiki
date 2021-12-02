@@ -13,5 +13,7 @@ The SQL server mailing system uses four primary components
 Database Mail has two configuration objects: The database configuration objects provide a way for you to configure the settings that Database mail should use when sending an email from your database application or SQL Server Agent.
 * Database Mail acounts
 * Database Mail profiles
+
 ![Database Mail Configuration Object Relationship](https://docs.microsoft.com/en-us/sql/relational-databases/database-mail/media/databasemailprofileaccount.gif?view=sql-server-ver15)
+
 [Further information can be fount at](https://docs.microsoft.com/en-us/sql/relational-databases/database-mail/database-mail?view=sql-server-ver15)
