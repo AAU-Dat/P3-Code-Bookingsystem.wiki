@@ -35,9 +35,9 @@ First of all, it must be stated that this is freely available with some non esse
 ## Prerequisites
 Before you can start using the API, you need to do the following:
 
-Create a SendGrid [account](https://sendgrid.com/pricing/).
-Create an [API Key](https://app.sendgrid.com/settings/api_keys).
-Make sure you have [curl](https://curl.se/) installed on your machine.
+* Create a SendGrid [account](https://sendgrid.com/pricing/).
+* Create an [API Key](https://app.sendgrid.com/settings/api_keys).
+* Make sure you have [curl](https://curl.se/) installed on your machine.
 
 ## Building a API call
 The API must have the following components:
