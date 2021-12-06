@@ -71,3 +71,10 @@ Further documentation can be found [here](https://docs.sendgrid.com/api-referenc
 # Conclusion
 SQL server and SMTP require a server to setup, but that gives the advantage of full control, where as SendGrid has the opposite effect. The scalability of all of them are relative, but scale won't be relevant for this project.
 
+
+# When do we need to send mails?
+Mails are required to be sent at different points in the systems execution. This also varies depending on how the system is implemented. For now assume there are no monetary transactions, then the mails need to be sent at these times
+* When a reservation is made / requested
+* When a reservation is accepted or declined
+* When an upcoming reservation is close to starting
+* When a reservation has ended (?)
