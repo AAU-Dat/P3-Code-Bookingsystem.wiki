@@ -74,7 +74,7 @@ SQL server and SMTP require a server to setup, but that gives the advantage of f
 
 # When do we need to send mails?
 Mails are required to be sent at different points in the systems execution. This also varies depending on how the system is implemented. For now assume there are no monetary transactions, then the mails need to be sent at these times
-* When a reservation is made / requested
-* When a reservation is accepted or declined
+* When a reservation is made / requested => Borgerforeningen & maybe Guest
+* When a reservation is accepted or declined => Guest
 * When an upcoming reservation is close to starting
 * When a reservation has ended (?)
